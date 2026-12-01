@@ -20,7 +20,7 @@ class CartModel {
   final List<CartItemModel> card;
 
   CartModel({required this.card});
-
+  //test2
   factory CartModel.fromJson(Map<String, dynamic> json) {
     final listCartItems = json["data"]
         .map<CartItemModel>(
